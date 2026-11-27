@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+scipy
+torch
+huggingface_hub
+yfinance
+transformers
+jupyter
