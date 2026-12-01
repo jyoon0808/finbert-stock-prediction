@@ -1,0 +1,19 @@
+{
+  "validation_winner": "lstm_coverage",
+  "models": [
+    "lstm_coverage",
+    "lstm_dense",
+    "lstm_price"
+  ],
+  "trained_through_label_date": "2021-12-31",
+  "first_forecast_date": "2022-01-03",
+  "price_features": [
+    "ret",
+    "ar",
+    "dvol",
+    "vol10"
+  ],
+  "decision_window_sessions": 20,
+  "pcs": 8,
+  "model_source_sha256": "9c3cdd00d2b0dd6d75967b3332166a0d620e7580f8bf7629f0ca6a1870c1e1a3"
+}

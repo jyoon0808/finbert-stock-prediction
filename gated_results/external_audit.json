@@ -1,0 +1,13 @@
+{
+  "panel_sha256": "c7c2064a9723c9855d77c791974d7511a9f38213adeaaf676eb26fecab9b6bf4",
+  "selection_sha256": "c48f4479a6d0327833a4ae6a89dc8b18be21048a23e35a6e2c06d666da04887d",
+  "dates": 501,
+  "stocks": 12,
+  "stock_days": 6012,
+  "active_stock_days": 1565,
+  "inactive_stock_days": 4447,
+  "max_abs_inactive_difference": 0.0,
+  "first_signal": "2024-01-02",
+  "last_signal": "2025-12-30",
+  "last_label": "2025-12-31"
+}

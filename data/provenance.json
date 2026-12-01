@@ -1,0 +1,181 @@
+{
+  "price_file": "path2/data/prices_through_2026.csv.gz",
+  "price_sha256": "698fb0bb460114e69f8256443c1c271264af4af03d96cc1f4c3a7187797378cc",
+  "provider": "https://query1.finance.yahoo.com/v8/finance/chart/{ticker}",
+  "calendar": "exchange_calendars 4.13.4, XNYS",
+  "news_segments": [
+    {
+      "file": "path1/data/finbert_daily.npz",
+      "sha256": "cc3caa1128a1282c7791347b83c0f4b46165edd4034128117e49a30b90b743b1",
+      "news_file": "path1/data/news.csv.gz",
+      "news_sha256": "5457273abda6141f23ab4bbab00cd1ff040c8e5566ced91087ff27d422420045",
+      "first_session": "2015-01-02",
+      "last_session": "2023-12-29",
+      "titles_linked": 167015,
+      "observed_stock_days": 31576,
+      "model": "ProsusAI/finbert",
+      "revision": "0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031",
+      "precision": "FP16 GPU",
+      "pooling": "last_hidden_state[:, 0, :] arithmetic mean across headlines"
+    },
+    {
+      "file": "path2/data/finbert_extension.npz",
+      "sha256": "dff713873bc1125cbde52b0bce399189bb87516e4bdc3a767d2299d27e10f860",
+      "news_file": "path2/data/news_extension.csv.gz",
+      "news_sha256": "10996d27bd3b5da2466391f6e7d78601a5daab381651a1813efcbecf3f258690",
+      "first_session": "2024-01-02",
+      "last_session": "2025-12-31",
+      "titles_linked": 7565,
+      "observed_stock_days": 4482,
+      "model": "ProsusAI/finbert",
+      "revision": "0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031",
+      "precision": "FP16 GPU",
+      "pooling": "last_hidden_state[:, 0, :] arithmetic mean across headlines"
+    },
+    {
+      "file": "path2/data/replication/finbert_2026.npz",
+      "sha256": "99528af41e651a8be6ba1d770e651293240e536097a52a0b6e1ec63dd00fc861",
+      "news_file": "path2/data/replication/news_2026.csv.gz",
+      "news_sha256": "41c7f1751b5564bb323e8d0cb250552f92658ed4daf35d263c9c4ab207721787",
+      "first_session": "2026-01-02",
+      "last_session": "2026-11-30",
+      "titles_linked": 10520,
+      "observed_stock_days": 4086,
+      "model": "ProsusAI/finbert",
+      "revision": "0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031",
+      "precision": "FP16 GPU",
+      "pooling": "last_hidden_state[:, 0, :] arithmetic mean across headlines"
+    }
+  ],
+  "sessions": 2995,
+  "firms": 29,
+  "features": [
+    "ret",
+    "ar",
+    "dvol",
+    "vol10"
+  ],
+  "first_signal": "2015-01-02",
+  "last_labeled_signal": "2026-11-27",
+  "last_label": "2026-11-30",
+  "annual": {
+    "2015": {
+      "sessions": 252,
+      "labeled_sessions": 252,
+      "stock_days_with_news": 1561,
+      "article_associations": 3939,
+      "firms_with_news": 10
+    },
+    "2016": {
+      "sessions": 252,
+      "labeled_sessions": 252,
+      "stock_days_with_news": 2339,
+      "article_associations": 7147,
+      "firms_with_news": 17
+    },
+    "2017": {
+      "sessions": 251,
+      "labeled_sessions": 251,
+      "stock_days_with_news": 3239,
+      "article_associations": 11310,
+      "firms_with_news": 18
+    },
+    "2018": {
+      "sessions": 251,
+      "labeled_sessions": 251,
+      "stock_days_with_news": 3857,
+      "article_associations": 14241,
+      "firms_with_news": 23
+    },
+    "2019": {
+      "sessions": 252,
+      "labeled_sessions": 252,
+      "stock_days_with_news": 4864,
+      "article_associations": 20028,
+      "firms_with_news": 26
+    },
+    "2020": {
+      "sessions": 253,
+      "labeled_sessions": 253,
+      "stock_days_with_news": 4375,
+      "article_associations": 22718,
+      "firms_with_news": 28
+    },
+    "2021": {
+      "sessions": 252,
+      "labeled_sessions": 252,
+      "stock_days_with_news": 3102,
+      "article_associations": 13253,
+      "firms_with_news": 15
+    },
+    "2022": {
+      "sessions": 251,
+      "labeled_sessions": 251,
+      "stock_days_with_news": 3945,
+      "article_associations": 27858,
+      "firms_with_news": 18
+    },
+    "2023": {
+      "sessions": 250,
+      "labeled_sessions": 250,
+      "stock_days_with_news": 4294,
+      "article_associations": 46521,
+      "firms_with_news": 19
+    },
+    "2024": {
+      "sessions": 252,
+      "labeled_sessions": 252,
+      "stock_days_with_news": 1955,
+      "article_associations": 3056,
+      "firms_with_news": 29
+    },
+    "2025": {
+      "sessions": 250,
+      "labeled_sessions": 250,
+      "stock_days_with_news": 2527,
+      "article_associations": 4509,
+      "firms_with_news": 29
+    },
+    "2026": {
+      "sessions": 229,
+      "labeled_sessions": 228,
+      "stock_days_with_news": 4086,
+      "article_associations": 10520,
+      "firms_with_news": 29
+    }
+  },
+  "historical_price_vintages": [
+    {
+      "file": "path1/data/prices.csv.gz",
+      "sha256": "65eed6dccd1c3c2b8db7b3bcf038369234ad5442c7cbcef7dfe8587ceeb5aab0",
+      "overlap_sessions": 2264,
+      "changed_volume_cells": 0,
+      "max_abs_feature_difference": {
+        "ret": 1.46450474858284e-06,
+        "ar": 1.7650891095399857e-06,
+        "dvol": 0.0,
+        "vol10": 5.406327545642853e-07
+      },
+      "max_abs_target_difference": 1.7649286035981149e-06,
+      "max_abs_adjusted_return_revision": 1.4646426689246539e-06
+    },
+    {
+      "file": "path2/data/prices.csv.gz",
+      "sha256": "5fed3d8b6eb9482d057a0ffa9b621ac677fa9b4eb689a109ae1f40776976a745",
+      "overlap_sessions": 2766,
+      "changed_volume_cells": 0,
+      "max_abs_feature_difference": {
+        "ret": 1.5925616025924683e-06,
+        "ar": 1.7778947949409485e-06,
+        "dvol": 0.0,
+        "vol10": 5.206093192100525e-07
+      },
+      "max_abs_target_difference": 1.777237398137288e-06,
+      "max_abs_adjusted_return_revision": 1.5934652363158719e-06
+    }
+  ],
+  "timing": "Every included headline has an encoded count and maps to the first SPY session strictly after its recorded UTC availability date. Historical publication timing and retrospective search completeness remain uncertain.",
+  "corpus": "FNSPID/Nasdaq through 2023; English US Google News RSS for 20 frozen financial publisher domains from 2024 through November 2026.",
+  "panel_sha256": "4988cd5dd0075e4fb17c0ef4ebc588d6d227fd7947fc2c294cc8d72282c76fed",
+  "panel_bytes": 95798643
+}

@@ -1,0 +1,8 @@
+{
+  "issuers": {"ADBE": ["Adobe"], "AMGN": ["Amgen"], "AXP": ["American Express"], "DE": ["Deere", "John Deere"], "IBM": ["IBM", "International Business Machines"], "MCD": ["McDonald's", "McDonald’s", "McDonalds"], "MRK": ["Merck"], "NKE": ["Nike"], "QCOM": ["Qualcomm"], "SBUX": ["Starbucks"], "V": ["Visa"], "VZ": ["Verizon"]},
+  "publisher_rule": "Use exact original path2/prepare_news.py financial-publisher whitelist, title match, ticker tag, roundup exclusion and same-session title deduplication. Literal first alias in intitle query as in original. Merck and Visa aliases can also match unrelated entities. This source is retrospective.",
+  "price_start": "2023-08-01", "publication_start": "2023-08-01", "end_exclusive": "2026-01-01", "evaluation_first_origin": "2024-01-02", "evaluation_last_origin": "2025-12-30",
+  "news_queries": "12 fixed issuers x 29 fixed calendar months. POST-freeze first bounded access probe uses ADBE August 2023, one request per source. Google News RSS, US English; Yahoo Finance query1 historical chart.",
+  "source_days": "For each session, every calendar-day query partition from the previous session UTC date through this session minus one day must have succeeded. Mark incomplete issuer-session text features missing, never as zero. For final all-issuer analyses all text lookbacks must have full source coverage. Do not backfill from different sources. No evaluation outcomes used in selection, acquisition, or exclusion.",
+  "evaluation": "Use frozen original coefficients/register, all eligible issuer-days whether or not headlines were retrieved; same fixed price and coverage controls."
+}

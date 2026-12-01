@@ -1,0 +1,13 @@
+ticker,expected_queries,completed_queries,retrieved_before_filter,retained_all_sessions,retained_evaluation,evaluation_days,evaluation_days_with_titles,evaluation_unavailable
+ADBE,29,29,359,93,81,501,58,0
+AMGN,29,29,197,64,59,501,48,0
+AXP,29,29,268,85,80,501,64,0
+DE,29,29,220,63,57,501,42,0
+IBM,29,29,315,161,138,501,102,0
+MCD,29,29,778,246,224,501,137,0
+MRK,29,29,257,126,111,501,86,0
+NKE,29,29,951,310,282,501,166,0
+QCOM,29,29,297,137,120,501,91,0
+SBUX,29,29,361,170,151,501,105,0
+V,29,29,608,196,175,501,126,0
+VZ,29,29,283,149,129,501,102,0

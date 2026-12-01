@@ -1,0 +1,20 @@
+{
+  "google": {
+    "url": "https://news.google.com/rss/search?q=intitle%3A%22Adobe%22+stock+after%3A2023-07-31+before%3A2023-09-01&hl=en-US&gl=US&ceid=US%3Aen",
+    "utc": "2026-12-01T15:32:25.530577+00:00",
+    "status": 200,
+    "content_type": "application/xml; charset=utf-8",
+    "bytes": 11613,
+    "sha256": "c7f5c20345fe038ba24be1f81eb062a95db707207ff5c5ea287e27dcf4206741",
+    "valid": true
+  },
+  "yahoo": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ADBE?period1=1690848000&period2=1767225600&interval=1d",
+    "utc": "2026-12-01T15:32:26.646371+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 64264,
+    "sha256": "524272a7b7f6aab1a4eb245768fb5438e93e31b1bb6e886fe813b941f4d6819d",
+    "valid": true
+  }
+}

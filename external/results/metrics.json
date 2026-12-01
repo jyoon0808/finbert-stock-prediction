@@ -1,0 +1,30 @@
+{
+  "stock_days": 6012,
+  "sessions": 501,
+  "rmse_bp": {
+    "price_lstm": 167.18650163684654,
+    "calibrated_price": 167.19718807912898,
+    "coverage": 167.18447885178628,
+    "sentiment": 167.1806073835005
+  },
+  "paired": [
+    {
+      "reference": "price_lstm",
+      "gain_bp": 0.005894253346030998,
+      "ci_low_bp": -0.05051398817891486,
+      "ci_high_bp": 0.062460692070010086
+    },
+    {
+      "reference": "calibrated_price",
+      "gain_bp": 0.016580695628466702,
+      "ci_low_bp": -0.01984592085163637,
+      "ci_high_bp": 0.053990256705989205
+    },
+    {
+      "reference": "coverage",
+      "gain_bp": 0.0038714682857807214,
+      "ci_low_bp": -0.028550787172111798,
+      "ci_high_bp": 0.036131792664591024
+    }
+  ]
+}

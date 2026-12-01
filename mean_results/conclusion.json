@@ -1,0 +1,13 @@
+{
+  "semantic_winner": "sentiment",
+  "validation_gate": true,
+  "primary_gate_passed": false,
+  "fitting_first_decision": "2022-01-03",
+  "fitting_last_outcome": "2023-12-29",
+  "test_first_decision": "2024-01-02",
+  "test_last_decision": "2026-11-27",
+  "test_last_outcome": "2026-11-30",
+  "decision_sessions": 730,
+  "stock_days": 21170,
+  "selection_sha256": "3a219d40d5f281174b05ee4464669f42d67dcc9fa7b01c3a11d2676a7880a67b"
+}

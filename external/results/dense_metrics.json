@@ -1,0 +1,12 @@
+{
+  "interpretation": "Descriptive transfer of original price and dense sequence LSTMs.",
+  "dates": 501,
+  "stock_days": 6012,
+  "price_rmse_bp": 167.18650164193357,
+  "dense_rmse_bp": 167.3517004488762,
+  "gain_bp": -0.16519880694261246,
+  "ci_low_bp": -0.2702480603781495,
+  "ci_high_bp": -0.055800104017804865,
+  "price_direction_accuracy": 0.49367930805056554,
+  "dense_direction_accuracy": 0.4886892880904857
+}

@@ -1,0 +1,13 @@
+{
+  "stock_days": 21170,
+  "sessions": 730,
+  "actual_rmse_bp": 201.22232722411735,
+  "neutral_rmse_bp": 201.23041632599683,
+  "lower_or_equal": 172,
+  "shuffles": 999,
+  "shuffle_median_bp": 201.22757339046822,
+  "shuffle_95_range_bp": [
+    201.21541501342992,
+    201.23900097518566
+  ]
+}

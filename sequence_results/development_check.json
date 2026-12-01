@@ -1,0 +1,26 @@
+{
+  "reference": "Archived original 2022\u20132023 forecast CSV, recalculated on the common panel; absolute forecast differences expressed in basis points.",
+  "arms": {
+    "price": {
+      "rows": 14500,
+      "max_absolute_original_checkpoint_replay_difference_bp": 0.00036064449334240536,
+      "mean_absolute_original_checkpoint_replay_difference_bp": 2.816346333374174e-05,
+      "saved_readout_mean_residual": -7.656710514656251e-20,
+      "maximum_absolute_ridge_equation_residual": 2.3310346708438345e-18
+    },
+    "coverage": {
+      "rows": 14500,
+      "max_absolute_original_checkpoint_replay_difference_bp": 0.00027207887651312275,
+      "mean_absolute_original_checkpoint_replay_difference_bp": 2.6941804309054222e-05,
+      "saved_readout_mean_residual": -1.5313421029312505e-20,
+      "maximum_absolute_ridge_equation_residual": 2.168404344971009e-18
+    },
+    "dense": {
+      "rows": 14500,
+      "max_absolute_original_checkpoint_replay_difference_bp": 0.00029674614438444935,
+      "mean_absolute_original_checkpoint_replay_difference_bp": 2.9226506949267552e-05,
+      "saved_readout_mean_residual": -8.422381566121877e-20,
+      "maximum_absolute_ridge_equation_residual": 1.734723475976807e-18
+    }
+  }
+}

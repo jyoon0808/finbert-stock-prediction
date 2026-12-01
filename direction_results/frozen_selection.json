@@ -1,0 +1,55 @@
+{
+  "sha256": {
+    "panel.npz": "4988cd5dd0075e4fb17c0ef4ebc588d6d227fd7947fc2c294cc8d72282c76fed",
+    "direction_model.py": "55fd8123c758b1fc9b2788457a343cd5220ec5fd5edaab7cbd6cff987a362c04",
+    "DIRECTION_PROTOCOL.md": "101f48273ab9e241c7c1a765c97a5c20b646e23bb540e7ddbfa62f792093d417"
+  },
+  "validation_last_outcome": "2023-12-29",
+  "choices": {
+    "price": {
+      "architecture": "late",
+      "epochs": 2,
+      "threshold": 0.52
+    },
+    "coverage": {
+      "architecture": "late",
+      "epochs": 2,
+      "threshold": 0.52
+    },
+    "finbert": {
+      "architecture": "late",
+      "epochs": 2,
+      "threshold": 0.52
+    }
+  },
+  "seeds": [
+    17,
+    43
+  ],
+  "folds": [
+    {
+      "year": 2021,
+      "train_rows": 42949,
+      "evaluation_rows": 7308,
+      "last_training_outcome": "2020-12-31",
+      "first_evaluation_decision": "2021-01-04",
+      "last_evaluation_outcome": "2022-01-03"
+    },
+    {
+      "year": 2022,
+      "train_rows": 50257,
+      "evaluation_rows": 7279,
+      "last_training_outcome": "2021-12-31",
+      "first_evaluation_decision": "2022-01-03",
+      "last_evaluation_outcome": "2023-01-03"
+    },
+    {
+      "year": 2023,
+      "train_rows": 57536,
+      "evaluation_rows": 7221,
+      "last_training_outcome": "2022-12-30",
+      "first_evaluation_decision": "2023-01-03",
+      "last_evaluation_outcome": "2023-12-29"
+    }
+  ]
+}

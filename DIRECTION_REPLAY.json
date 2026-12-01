@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "method": "Copied the frozen selection into an empty temporary directory and reran annual model fitting and evaluation. The original forecast files were read only. No model selection was rerun.",
+  "command": "python direction_model.py evaluate --results <fresh_directory_with_frozen_selection.json>",
+  "model_threads": 2,
+  "torch": "2.7.1+cpu",
+  "years": [
+    2024,
+    2025,
+    2026
+  ],
+  "rows": 21170,
+  "dates": 730,
+  "issuers": 29,
+  "compared_columns": 23,
+  "archived_and_replayed_prediction_cells_match_exactly": true,
+  "per_arm": {
+    "price": {
+      "probabilities_checked": 21170,
+      "max_absolute_probability_difference": 0.0,
+      "class_mismatches": 0,
+      "replayed_accuracy": 0.5080774681152574
+    },
+    "coverage": {
+      "probabilities_checked": 21170,
+      "max_absolute_probability_difference": 0.0,
+      "class_mismatches": 0,
+      "replayed_accuracy": 0.5082664147378365
+    },
+    "finbert": {
+      "probabilities_checked": 21170,
+      "max_absolute_probability_difference": 0.0,
+      "class_mismatches": 0,
+      "replayed_accuracy": 0.5080302314596127
+    }
+  },
+  "metric_rows_compared_exactly": 48,
+  "comparison_rows_compared_exactly": 5,
+  "matching_sha256": {
+    "frozen_selection.json": "d36a67c77be5cc20009d33a533b85eee5204a3c2031893e5a74760476cd81da0",
+    "holdout_predictions.csv.gz": "daeb6895d7742c9b72d33951a689c7c56febbca06cf4a829b61d14ccdfd907ee",
+    "holdout_metrics.csv": "36dbfd8547766e5dbb28c6b440e663190302ec2b66d7433436adb84da1ae2b7e",
+    "paired_accuracy.csv": "804d1bd1e17ca146c806c5dd5ee07dfeabe75de148d0430ea1286819648a53d8",
+    "holdout_splits.csv": "31101597e6f363d844f45e23a07059d1a910cfa6d1b1a846d318e9c42dd426cb"
+  },
+  "digest_rule": "SHA-256 of the entire uncompressed CSV payload for gzip files and literal file bytes otherwise."
+}

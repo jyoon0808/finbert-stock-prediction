@@ -1,0 +1,32 @@
+{
+  "semantic_winner": "sentiment",
+  "alpha": {
+    "calibrated_price": 10.0,
+    "coverage": 10.0,
+    "sentiment": 10.0,
+    "dense_pca": 100.0,
+    "dense_full": 100.0
+  },
+  "validation_mse": {
+    "calibrated_price": 0.0002664817410914817,
+    "sentiment": 0.00026648438854314275,
+    "coverage": 0.00026650497587088387,
+    "dense_full": 0.00026651836443287053,
+    "dense_pca": 0.0002665210827050664,
+    "price_lstm": 0.0002665250440237464,
+    "zero": 0.0002666501556535354
+  },
+  "validation_dates": 374,
+  "inputs_sha256": {
+    "panel.npz": "4988cd5dd0075e4fb17c0ef4ebc588d6d227fd7947fc2c294cc8d72282c76fed",
+    "MEAN_PROTOCOL.md": "b1f78123716974dd5646a9f9ad57fa6c4dae81cfe2736b493117c688ac9851dd",
+    "mean_model.py": "d4a36ab0037e81ec5400bad5b50ab70ab739846a0ddb4241132f4796d9d8e633",
+    "lstm_price.pt": "4d4e7587ea924f798dcf5fa114b0c368b156e0208694238d5cdb4bd2e650317d",
+    "lstm_price.json": "e62c34440dd2f91801caa32776ea771d9f85c2ce5000eace1a6a6c9178db487e",
+    "transforms.npz": "9a244b3241f44371a6150617b265fb02a02443483f06e6f9f925ed381084dd9c"
+  },
+  "control": "coverage",
+  "test_first": "2024-01-01",
+  "forecast_end_exclusive": "2026-12-01",
+  "selection_metric": "pooled equal-session MSE"
+}

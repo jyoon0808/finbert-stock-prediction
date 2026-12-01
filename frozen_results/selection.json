@@ -1,0 +1,18 @@
+{
+  "selection": {
+    "price": [
+      "price",
+      1.0
+    ],
+    "coverage": [
+      "coverage",
+      1.0
+    ],
+    "text": [
+      "polarity",
+      1.0
+    ]
+  },
+  "last_development_year": 2023,
+  "code_sha256": "d69ca617b0edafd5b9effe3f09b057ae81283e6afceef541f0f5c108caf5925e"
+}

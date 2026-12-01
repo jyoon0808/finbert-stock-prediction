@@ -1,0 +1,14 @@
+family,arm,rmse_bp
+locked_correction,sentiment,167.1806073835005
+locked_correction,price_lstm,167.18650163462624
+locked_correction,coverage,167.18447885178628
+locked_correction,calibrated_price,167.19718807912898
+gated_correction,signed_tone,167.51198041617076
+gated_correction,raw_price,167.18650163684654
+gated_correction,matched_gate,167.32763915442462
+gated_correction,coverage,167.18447885178628
+sequence_transfer,dense,167.03842290061527
+sequence_transfer,price,167.05974332515905
+sequence_transfer,coverage,167.05443401483785
+sequence_transfer,raw_price,167.18650164189097
+sequence_transfer,neutral,167.035804832678

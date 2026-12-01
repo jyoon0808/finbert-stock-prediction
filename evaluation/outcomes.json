@@ -1,0 +1,123 @@
+{
+  "first_signal": "2024-01-02",
+  "last_signal": "2026-11-27",
+  "final_label": "2026-11-30",
+  "stock_days": 21170,
+  "days": 730,
+  "news_stock_days": 8539,
+  "uncertainty": {
+    "resamples": 5000,
+    "circular_block_sessions": 21,
+    "seed": 20261202,
+    "confidence": 0.95,
+    "adjustments": "Separate Holm adjustment of three one-sided tests against price and three against coverage. Individual intervals are pointwise."
+  },
+  "interpretation": "Positive gain means lower RMSE or higher direction accuracy for the locked semantic arm on this historical sample. No holdout results enter selection.",
+  "selections": {
+    "conditional_mean_text": "sentiment",
+    "calibrated_head_text": "polarity",
+    "direction_choices": {
+      "price": {
+        "architecture": "late",
+        "epochs": 2,
+        "threshold": 0.52
+      },
+      "coverage": {
+        "architecture": "late",
+        "epochs": 2,
+        "threshold": 0.52
+      },
+      "finbert": {
+        "architecture": "late",
+        "epochs": 2,
+        "threshold": 0.52
+      }
+    }
+  },
+  "primary": [
+    {
+      "family": "conditional_mean",
+      "comparisons": [
+        {
+          "comparator": "price",
+          "gain": 0.02505084193163043,
+          "gain_unit": "return_basis_points",
+          "ci_low": -0.016127174020044776,
+          "ci_high": 0.0675929486127465,
+          "one_sided_p": 0.127374525094981,
+          "holm_p": 0.382123575284943
+        },
+        {
+          "comparator": "coverage",
+          "gain": 0.00797134569486957,
+          "gain_unit": "return_basis_points",
+          "ci_low": -0.00810178037230358,
+          "ci_high": 0.02452556948857989,
+          "one_sided_p": 0.16556688662267546,
+          "holm_p": 0.49670065986802636
+        }
+      ],
+      "summary": "The observed RMSE improved against 2 of the two controls. 0 of the two superiority tests passed the registered Holm correction.",
+      "both_adjusted_p_below_05_and_positive": false
+    },
+    {
+      "family": "calibrated_head",
+      "comparisons": [
+        {
+          "comparator": "price",
+          "gain": -0.011847326476697617,
+          "gain_unit": "return_basis_points",
+          "ci_low": -0.029301468102148932,
+          "ci_high": 0.00561418380571581,
+          "one_sided_p": 0.913617276544691,
+          "holm_p": 1.0
+        },
+        {
+          "comparator": "coverage",
+          "gain": -0.008441418049187632,
+          "gain_unit": "return_basis_points",
+          "ci_low": -0.020600729614839254,
+          "ci_high": 0.003703404839141169,
+          "one_sided_p": 0.9128174365126974,
+          "holm_p": 1.0
+        }
+      ],
+      "summary": "The observed RMSE improved against 0 of the two controls. 0 of the two superiority tests passed the registered Holm correction.",
+      "both_adjusted_p_below_05_and_positive": false
+    },
+    {
+      "family": "direction",
+      "comparisons": [
+        {
+          "comparator": "price",
+          "gain": -0.004723665564476676,
+          "gain_unit": "accuracy_percentage_points",
+          "ci_low": -0.07557864903166234,
+          "ci_high": 0.061407652338182926,
+          "one_sided_p": 0.587882423515297,
+          "holm_p": 1.0
+        },
+        {
+          "comparator": "coverage",
+          "gain": -0.023618327822383378,
+          "gain_unit": "accuracy_percentage_points",
+          "ci_low": -0.10864430798299907,
+          "ci_high": 0.04723665564480228,
+          "one_sided_p": 0.7416516696660668,
+          "holm_p": 1.0
+        }
+      ],
+      "summary": "The observed directional accuracy improved against 0 of the two controls. 0 of the two superiority tests passed the registered Holm correction.",
+      "both_adjusted_p_below_05_and_positive": false
+    }
+  ],
+  "source_sha256": {
+    "mean_results/predictions.csv.gz": "bd5cac0ebfc6d443910a8de351d9473aa172f0bdee253e551187f888e856e4d0",
+    "frozen_results/predictions.csv.gz": "d24a96a85a1f3468083df1ddcfca1f4f298f48662328bc4805a4d5f8263605e7",
+    "direction_results/holdout_predictions.csv.gz": "b377e3bbf92d3e4493c4c2431f2645416cb3176dbc85ab62012ae2361d0ea437",
+    "mean_results/selection.json": "3a219d40d5f281174b05ee4464669f42d67dcc9fa7b01c3a11d2676a7880a67b",
+    "frozen_results/selection.json": "5c796477b34b98b15e1b91beb21a2a801e0853744bf62d29d1676cb3b9ae5bd3",
+    "direction_results/frozen_selection.json": "d36a67c77be5cc20009d33a533b85eee5204a3c2031893e5a74760476cd81da0",
+    "data/panel.npz": "4988cd5dd0075e4fb17c0ef4ebc588d6d227fd7947fc2c294cc8d72282c76fed"
+  }
+}

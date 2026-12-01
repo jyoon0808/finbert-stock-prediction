@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "isolation": "Newly extracted temporary ZIP containing model code, return-model checkpoints, mean protocol, numeric panel, archived directional decisions and selection. Python ignored environment path additions and used its safe-path option. The source repository was absent from the module search path.",
+  "versions": {
+    "python": "3.12.7",
+    "numpy": "2.2.6",
+    "pandas": "2.3.0",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.0",
+    "torch": "2.7.1+cpu",
+    "threadpoolctl": "3.6.0"
+  },
+  "precision": "CPU inference; model inputs and archived neural checkpoint weights use float32. Return-label storage and paired statistical evaluation use float64. CSV replay used round-trip numeric parsing.",
+  "commands": [
+    "python evaluate_study.py --self-test",
+    "python mean_model.py validate",
+    "python mean_model.py evaluate",
+    "python frozen_head.py",
+    "python evaluate_study.py"
+  ],
+  "panel_sha256": "4988cd5dd0075e4fb17c0ef4ebc588d6d227fd7947fc2c294cc8d72282c76fed",
+  "selected_return_arms": {
+    "conditional_mean": "sentiment",
+    "calibrated_head": [
+      "polarity",
+      1.0
+    ]
+  },
+  "development_selection_records_exact": true,
+  "direction_replay": "Rescored archived holdout class decisions and checked their locked thresholds. Directional LSTM training was outside this replay.",
+  "sample": {
+    "stock_days": 21170,
+    "decision_sessions": 730,
+    "same_day_news_stock_days": 8539,
+    "primary_paired_comparisons": 6
+  },
+  "tables": {
+    "mean_results/validation.csv": {
+      "rows": 66,
+      "columns": 10,
+      "max_abs_numeric_difference": 0.0,
+      "decompressed_bytes_identical": true
+    },
+    "mean_results/validation_pooled.csv": {
+      "rows": 22,
+      "columns": 7,
+      "max_abs_numeric_difference": 0.0,
+      "decompressed_bytes_identical": true
+    },
+    "mean_results/predictions.csv.gz": {
+      "rows": 21170,
+      "columns": 12,
+      "max_abs_numeric_difference": 0.0,
+      "decompressed_bytes_identical": true
+    },
+    "mean_results/holdout_metrics.csv": {
+      "rows": 21,
+      "columns": 9,
+      "max_abs_numeric_difference": 0.0,
+      "decompressed_bytes_identical": true
+    },
+    "frozen_results/validation.csv": {
+      "rows": 30,
+      "columns": 5,
+      "max_abs_numeric_difference": 0.0,
+      "decompressed_bytes_identical": true
+    },
+    "frozen_results/predictions.csv.gz": {
+      "rows": 21170,
+      "columns": 9,
+      "max_abs_numeric_difference": 0.0,
+      "decompressed_bytes_identical": true
+    },
+    "evaluation/performance.csv": {
+      "rows": 90,
+      "columns": 10,
+      "max_abs_numeric_difference": 0.0,
+      "decompressed_bytes_identical": true
+    },
+    "evaluation/comparisons.csv": {
+      "rows": 66,
+      "columns": 16,
+      "max_abs_numeric_difference": 0.0,
+      "decompressed_bytes_identical": true
+    },
+    "evaluation/date_level_scores.csv.gz": {
+      "rows": 21900,
+      "columns": 7,
+      "max_abs_numeric_difference": 0.0,
+      "decompressed_bytes_identical": true
+    }
+  },
+  "numeric_outcomes_json_exact": true,
+  "comparison_note": "Compressed headers can depend on write time. CSV payload comparisons use decompressed bytes. Numeric outcome equality excludes the file-digest map containing rebuilt compressed-file hashes."
+}

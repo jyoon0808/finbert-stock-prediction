@@ -1,9 +1,6 @@
-pandas
-numpy
-scikit-learn
-scipy
-torch
-huggingface_hub
-yfinance
-transformers
-jupyter
+numpy==2.2.6
+pandas==2.3.0
+scipy==1.15.3
+scikit-learn==1.7.0
+threadpoolctl==3.6.0
+torch==2.7.1

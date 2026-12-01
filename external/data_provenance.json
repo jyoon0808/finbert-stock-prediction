@@ -1,0 +1,62 @@
+{
+  "source": "Retrospective issuer-matched US-English Google News RSS and Yahoo adjusted charts",
+  "locked_acquisition_plan": "69f5d91f71fae6b685b3475b010e636bc66240726cbc10b56ed01a5b001b4272",
+  "protocol_sha256": "ae85142bb48807fa7383d00e3c2067339ba516b1258aea81e43153980a22f9a2",
+  "access_probe_sha256": "6acb73a57eb1e545fc6124baa2712ba1049db42119317a6c9585db281aa1a584",
+  "original_news_collector_sha256": "7d5c73e85c297554504c691b1b827ce13c214b26d2dab4378d2dfe99b4c97823",
+  "original_encoder_sha256": "05147499444e6c0332d2b34176dabfd29a382eb1f9c13000bd2836150de89e82",
+  "reference_calendar_sha256": "8bb495f7a4309e4b59df6ab089a0f9e24abcbbd36936904fb641f9c18e159137",
+  "original_price_features_sha256": "0b416992e38f06625a6de233fdd9dd28435cf60b5bd827e21e68a3ab9aa5029f",
+  "price_receipts_sha256": "6938c883aa19f30b6ec028d43fb3a1dc745516c72658a2efe1e2e1c8fd5e2f7f",
+  "news_receipts_sha256": "a6ad3054c4ca7310a4f520ba6d942f73c5e13e8b85992ac282bd253cd5be50c3",
+  "input_news_sha256": "e6bf80cd7b0d562c47f53efc5f4509b65308538f3887a62dac30e3997170d1d9",
+  "encoder_metadata_sha256": "6f06fffb9d6b339f361cfbcdd13c208b05a88be3fe49a22a5d477fd5e07fb697",
+  "polarity_sha256": "13fe76b16a565c9fdac5727932e0b62b9e0e4c5c045e934d3a38ed59d105039a",
+  "output_sha256": "c7c2064a9723c9855d77c791974d7511a9f38213adeaaf676eb26fecab9b6bf4",
+  "dense_encoder_output_sha256": "7afa8f2cd69a7804780cb59a0c92dfb87a4c7cbd342b1e3408fe9127fb367a69",
+  "dense_output_sha256": "3cc7f8df32aebcb9bca8512e3b4ffe5d99dbbcf6a1be4fa9d785c85d32e6384c",
+  "dates": [
+    "2023-08-02",
+    "2025-12-31"
+  ],
+  "evaluation_dates": [
+    "2024-01-02",
+    "2025-12-30"
+  ],
+  "outcome_dates": [
+    "2024-01-03",
+    "2025-12-31"
+  ],
+  "shape": [
+    607,
+    12
+  ],
+  "tickers": [
+    "ADBE",
+    "AMGN",
+    "AXP",
+    "DE",
+    "IBM",
+    "MCD",
+    "MRK",
+    "NKE",
+    "QCOM",
+    "SBUX",
+    "V",
+    "VZ"
+  ],
+  "requested_issuer_months": 348,
+  "completed_issuer_months": 348,
+  "queries_reaching_100_item_feed_cap": 0,
+  "headline_rows": 1800,
+  "issuer_sessions_with_headlines": 1282,
+  "evaluation_observations": 6012,
+  "evaluation_issuer_sessions_with_headlines": 1127,
+  "first_session_unobserved": "August 1 2023 was excluded from the modeling arrays. July receipts were out of scope.",
+  "confidence_limitations": [
+    "Retrospective, incomplete and mutable search index, with publisher and issuer-name filtering.",
+    "Some titles may be irrelevant, including foreign Merck articles or Visa homonyms.",
+    "Receipt timestamps can be date-only; each title starts at the first strictly later XNYS session.",
+    "Adjusted prices reflect the current vendor vintage. Both study cohorts share calendar dates and sources."
+  ]
+}
